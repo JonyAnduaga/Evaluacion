@@ -87,7 +87,7 @@ const styles = StyleSheet.create({
     color: '#007AFF',
   },
   locationButton: {
-    backgroundColor: '#f39c12', // Naranja
+    backgroundColor: '#f39c12', 
     width: '100%',
   },
   errorText: {
